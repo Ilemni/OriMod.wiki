@@ -1,3 +1,5 @@
 # Welcome to the OriMod wiki!
 ---
-This home page currently serves no purpose. If you're a developer that would like to make your mod compatible with ours, check the pages to the side.
+This mod brings a variety of abilities and mechanics from Ori and the Blind Forest to Terraria, such as Sein, Bash, Charge Jump, and more. Currently, all the abilities in Blind Forest, as well as one ability in Will of the Wisps, are included in the mod.
+
+This wiki is under construction.
